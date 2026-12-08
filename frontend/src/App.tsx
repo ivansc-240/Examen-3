@@ -7,10 +7,15 @@ import { Header } from "./components/organisms/Header"
 import { ProductContainer } from "./features/products/components/ProductContainer"
 import { getProducts } from "./features/products/services/products.service"
 import type { ProductsResponse } from "./features/products/types"
-import { getOffers } from "./features/offers/services/offers.service"
-import type { Offer } from "./features/offers/types"
 
 const pageSize = 10
+
+type Offer = {
+  id: number
+  name: string
+  code: string
+  discountPercentage: number
+}
 
 function App() {
   const [page, setPage] = useState(1)
