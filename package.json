@@ -1,0 +1,19 @@
+{
+  "name": "examen_progra_web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ivansc-240/Examen-3.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ivansc-240/Examen-3/issues"
+  },
+  "homepage": "https://github.com/ivansc-240/Examen-3#readme"
+}

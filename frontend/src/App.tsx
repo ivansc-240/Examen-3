@@ -7,14 +7,20 @@ import { Header } from "./components/organisms/Header"
 import { ProductContainer } from "./features/products/components/ProductContainer"
 import { getProducts } from "./features/products/services/products.service"
 import type { ProductsResponse } from "./features/products/types"
+import { getOffers } from "./features/services/offers.service.ts"
+import type { Offer } from "./features/offers/types"
 
 const pageSize = 10
 
-type Offer = {
-  id: number
-  name: string
-  code: string
-  discountPercentage: number
+async function getOffers(): Promise<Offer[]> {
+  const response = await fetch("/api/offers")
+
+  if (!response.ok) {
+    throw new Error("No se pudieron cargar los cupones disponibles")
+  }
+
+  const data = await response.json()
+  return Array.isArray(data) ? data : data.offers ?? data.data ?? []
 }
 
 function App() {
